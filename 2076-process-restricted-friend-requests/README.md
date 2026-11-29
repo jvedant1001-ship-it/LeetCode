@@ -4,7 +4,7 @@
 - **Difficulty:** Hard
 - **Language:** Python
 - **Solved:** 2026-11-29
-- **Link:** https://leetcode.com/problems/process-restricted-friend-requests/
+- **Link:** https://leetcode.com/problems/process-restricted-friend-requests/submissions/2205684059/
 
 ## Complexity
 
