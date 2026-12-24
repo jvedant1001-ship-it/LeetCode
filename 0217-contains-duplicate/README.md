@@ -4,7 +4,7 @@
 - **Difficulty:** Easy
 - **Language:** Python
 - **Solved:** 2026-12-24
-- **Link:** https://leetcode.com/problems/contains-duplicate/
+- **Link:** https://leetcode.com/problems/contains-duplicate/submissions/2223978818/
 
 ## Complexity
 
