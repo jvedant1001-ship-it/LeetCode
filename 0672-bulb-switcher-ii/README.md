@@ -4,7 +4,7 @@
 - **Difficulty:** Medium
 - **Language:** Python
 - **Solved:** 2026-12-24
-- **Link:** https://leetcode.com/problems/bulb-switcher-ii/
+- **Link:** https://leetcode.com/problems/bulb-switcher-ii/submissions/2224360346/
 
 ## Complexity
 
