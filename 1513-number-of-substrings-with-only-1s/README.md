@@ -4,7 +4,7 @@
 - **Difficulty:** Medium
 - **Language:** Python
 - **Solved:** 2026-12-25
-- **Link:** https://leetcode.com/problems/number-of-substrings-with-only-1s/description/
+- **Link:** https://leetcode.com/problems/number-of-substrings-with-only-1s/submissions/2224943068/
 
 ## Complexity
 
